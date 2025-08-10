@@ -1,0 +1,74 @@
+/* ============= Colores y tipografías base ============= */
+#titulo {
+    -fx-font-family: "Montserrat";
+    -fx-font-size: 12px;
+    -fx-text-fill: #FFFFFF;
+}
+
+#fondo { -fx-background-color: #000000; }
+
+Pane {
+    -fx-border-color: #000000;
+    -fx-background-color: #008287;
+}
+
+AnchorPane { -fx-border-color: #000000; }
+
+Label {
+    -fx-border-color: #008287;
+    -fx-border-width: 2;
+    -fx-text-fill: #008287;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 12px;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+}
+
+Button {
+    -fx-background-color: #008287;
+    -fx-border-color: #FFFFFF;
+    -fx-border-width: 2;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Montserrat";
+    -fx-font-size: 12px;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+}
+
+/* Asegúrate de usar el selector correcto según cómo se llame la clase de tus nodos */
+.smart-graph-vertex {
+    -fx-pref-width: 15px;
+    -fx-pref-height: 15px;
+    -fx-min-width: 15px;
+    -fx-min-height: 15px;
+    -fx-max-width: 15px;
+    -fx-max-height: 15px;
+    -fx-font-size: 5px;  /* Si muestra texto, lo reduce */
+}
+
+/* Para cambiar el tamaño del texto que se muestra como nombre de los nodos */
+.smart-graph-vertex-label {
+    -fx-font-size: 10px; /* Ajusta a un tamaño más pequeño si lo deseas */
+}
+
+/* Para cambiar el tamaño del texto que aparece en las aristas (por ejemplo, distancia, costo, tiempo) */
+.smart-graph-edge-label {
+    -fx-font-size: 10px; /* Ajusta a un tamaño más pequeño si lo deseas */
+}
+
+
+#autor {
+    -fx-font-family: "Montserrat";
+    -fx-text-fill: #FFFF00;
+    -fx-font-size: 12px;
+}
+
+Button:hover   { -fx-background-color: #333333; }
+Button:pressed { -fx-background-color: #FFFFFF; -fx-text-fill: #000000; }
+
+.smart-graph-vertex { -fx-fill: #3498db; -fx-stroke: black; }
+.smart-graph-edge   { -fx-stroke: #2ecc71; -fx-stroke-width: 2px; }
+
+/* opcional: colores para origen y destino si los usas */
+.smart-graph-vertex.origen  { -fx-fill: #f1c40f; }
+.smart-graph-vertex.destino { -fx-fill: #e67e22; }
